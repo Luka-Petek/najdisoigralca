@@ -1094,7 +1094,7 @@ app.delete('/indexKomentarji/:id', async (req, res) => {
 });
 
 app.get('/', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'index.html'));
+  res.sendFile(path.join(__dirname, 'public/html', 'index.html'));
 });
 
 app.listen(process.env.PORT);                                   //nastavis port kjer server poslusa
