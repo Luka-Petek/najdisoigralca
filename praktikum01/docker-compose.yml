@@ -34,11 +34,11 @@ services:
     working_dir: /usr/src/app
     command: ["node", "server.js"]
     volumes:
-      - /mnt/pool1/projects/najdisoigralca/praktikum01/node:/usr/src/app
-      - /mnt/pool1/projects/najdisoigralca/praktikum01/public/html:/usr/src/app/public
-      - /mnt/pool1/projects/najdisoigralca/praktikum01/public/css:/usr/src/app/public/css
-      - /mnt/pool1/projects/najdisoigralca/praktikum01/public/js:/usr/src/app/public/js
-      - /mnt/pool1/projects/najdisoigralca/praktikum01/public/images:/usr/src/app/public/images
+      - C:/Projects/projects/najdisoigralca/praktikum01/node:/usr/src/app
+      - C:/Projects/projects/najdisoigralca/praktikum01/public/html:/usr/src/app/public
+      - C:/Projects/projects/najdisoigralca/praktikum01/public/css:/usr/src/app/public/css
+      - C:/Projects/projects/najdisoigralca/praktikum01/public/js:/usr/src/app/public/js
+      - C:/Projects/projects/najdisoigralca/praktikum01/public/images:/usr/src/app/public/images
 
     ports:
       - "3000:3000"
